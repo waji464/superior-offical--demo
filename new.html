@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+     <link rel="icon" type="image/png" sizes="42x42" href="Superior Group of Colleges Logo.svg">
+  <title>Superior College — News & Updates</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+    body { background: lightgray; color: teal; line-height: 1.6; }
+    header {
+      background: teal;
+      color: lightgray;
+      text-align: center;
+      padding: 40px 20px;
+      animation: fadeInDown 1s ease-in-out;
+    }
+    header h1 { font-size: 2.75rem; margin-bottom: 10px; }
+    header p { font-size: 1.15rem; }
+    section { padding: 50px 10%; }
+    .news-list { display: flex; flex-direction: column; gap: 20px; margin-top: 30px; }
+    .news-item {
+      background:lightgray;
+      outline: teal;
+      border-radius: 8px;
+      padding: 20px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .news-item:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+    .news-item h2 { color: teal; margin-bottom: 8px; outline: teal; font-size: 1.5rem; }
+    .news-item time { display: block; color: teal; font-size: 0.95rem; margin-bottom: 10px; }
+    .news-item p { color:teal; }
+    @keyframes fadeInDown {
+      from { opacity: 0; transform: translateY(-30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    footer {
+      text-align: center;
+      background:teal;
+      color: lightgray;
+      padding: 20px;
+      margin-top: 50px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Superior College News & Updates</h1>
+    <p>Stay informed about the latest developments and announcements</p>
+  </header>
+  <section>
+    <div class="news-list">
+      <article class="news-item">
+        <h2>Professor Waqas Anjum Promoted as Principal</h2>
+        <time>September 7, 2025</time>
+        <p>Today marks a great moment of pride as Professor Waqas Anjum has been officially promoted to the esteemed position of Principal at Superior Group of Colleges, Rawalpindi. The faculty and staff extend their heartfelt congratulations!</p>
+      </article>
+      <article class="news-item">
+        <h2>“Mastering the Art of Teaching” Workshop Held</h2>
+        <time>August 2025</time>
+        <p>Superior College Rawalpindi organized a successful professional development workshop titled “Mastering the Art of Teaching.” The event aimed to equip faculty with advanced pedagogical strategies and best practices. It underscores our commitment to continuous improvement and academic excellence.</p>
+      </article>
+      <article class="news-item">
+        <h2>Admissions Open for BS Programs</h2>
+        <time>May 2025</time>
+        <p>Admissions are now open for BS-level programs at Superior College Rawalpindi, D-2 Sixth Road Campus. Prospective students are encouraged to apply early to secure their place in our upcoming academic session.</p>
+      </article>
+    </div>
+  </section>
+  <footer>
+    © 2025 Superior College Rawalpindi — All Rights Reserved
+  </footer>
+</body>
+</html>

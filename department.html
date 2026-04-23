@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Department of Computer Science – Superior College 6th Road Campus</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" type="image/png" sizes="42x42" href="Superior Group of Colleges Logo.svg">
+  <link href="styles.css" rel="stylesheet">
+  <style>
+    :root {
+  --primary-color:teal;
+  --accent-color: lightgray;
+  --bg-color:lightgray;
+  --text-color: black;
+  --hero-height: 65vh;
+}
+body {
+  margin: 0;
+  font-family: "Segoe UI",sans-serif;
+  color: var(--text-color);
+  background: var(--bg-color);
+  line-height: 1.6;
+}
+a { color: var(--primary-color); text-decoration: none; }
+.hero {
+  position: relative;
+  height: var(--hero-height);
+  background: url(WhatsApp\ Image\ 2025-08-04\ at\ 16.33.39_1f88de08.jpg)center/cover no-repeat;
+  display: flex; align-items: center; justify-content: center;
+  text-align: center; color: #fff;
+}
+.hero::after {
+  content: ""; background: rgba(0,0,0,0.45);
+  position: absolute; inset: 0;
+}
+.hero-content {
+  position: relative; z-index: 2;
+  max-width: 100%; margin: 0 20px;
+  
+}
+.hero-content h1 {
+  font-size: clamp(2rem,6vw,4rem); margin-bottom: 0.2em;
+  text-shadow: 0 2px 6px rgba(0,0,0,0.8);
+}
+.hero-content p {
+  font-size: clamp(1rem,2.5vw,1.3rem);
+  margin-bottom: 1.2em;
+}
+.hero-content button {
+  background: var(--accent-color); border: none;
+  color: #000; font-size: 1.1rem;
+  padding: 0.8em 1.6em; cursor: pointer;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.3);
+  transition: 0.3s;
+}
+.hero-content button:hover {
+  background: lightblue; /* lighter accent */
+}
+.overview, .programs, .gallery {
+  max-width: 960px; margin: 3em auto; padding: 0 1em;
+}
+.overview h2, .programs h2, .gallery h2 {
+  font-size: 1.8rem; margin-bottom: 0.6em;
+  border-bottom: 3px solid var(--primary-color);
+  display: inline-block;
+}
+.overview ul {
+  columns: 2; margin: 1em 0;
+}
+.programs .tab-list {
+  display: flex; flex-wrap: wrap; gap: 0.6em; margin-bottom: 1em;
+}
+.programs .tab {
+  flex: 1 1 30%; padding: 0.8em;
+  background: #ddd; border: none; cursor: pointer;
+  font-size: 1rem; transition: 0.2s;
+}
+.programs .tab.active {
+  background: var(--primary-color); color: #fff;
+}
+.programs .tab-panel {
+  display: none; animation: fadein 0.5s;
+}
+.programs .tab-panel.active {
+  display: block;
+}
+@keyframes fadein {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.gallery .grid {
+  display: grid; gap: 1em;
+  grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+}
+.gallery img {
+  width: 100%; height: auto;
+  border-radius: 6px; cursor: zoom-in;
+  transition: transform 0.3s;
+}
+.gallery img:hover {
+  transform: scale(1.03);
+}
+footer {
+  background: var(--primary-color);
+  color: #f0f0f0;
+  text-align: center;
+  padding: 2em 1em;
+  font-size: 0.95rem;
+}
+  </style>
+</head>
+<body>
+
+  <!-- Hero Section with YouTube video background (lazy‑loaded) -->
+  <header class="hero" id="top">
+    <div class="hero-content">
+      <h1>Department of Computer Science</h1>
+      <p>Superior College, 6<sup>th</sup> Road Campus, Saddique Chowk, Rawalpindi</p>
+      <button data-vid="VJQ6P7Ly5A8">▶ Play department video</button>
+    </div>
+  </header>
+
+  <!-- Department Overview & Affiliation -->
+  <section class="overview">
+    <h2>About the Department</h2>
+    <p>
+      The Department of Computer Science at Superior College, Saddique Chowk Campus (6<sup>th</sup> Road, Rawalpindi), is officially affiliated with <strong>University of the Punjab</strong>. It offers both 2‑year and 4‑year University programs:
+    </p>
+    <ul>
+      <li>Intermediate (ICS)</li>
+      <li>F.Sc. Pre‑Engineering / Pre‑Medical</li>
+      <li>I.Com</li>
+      <li>BSCS, BBA, BS Chemistry (4‑year)</li>
+    </ul>
+    <p>The college is fully recognized by PU for the 2024–25 session with morning and evening shifts—eligible for PU affiliation renewal. :contentReference[oaicite:9]{index=9}</p>
+  </section>
+
+  <!-- Program Tabs + Inline Video -->
+  <section class="programs">
+    <h2>Our Most Popular Programs</h2>
+    <div class="tab-list">
+      <button class="tab active" data-target="ics">ICS (F.Sc‑CS)</button>
+      <button class="tab" data-target="bs">BS Computer Science</button>
+      <button class="tab" data-target="bba">BBA / Commerce</button>
+    </div>
+    <div id="ics" class="tab-panel active">
+      <p>ICS is a gateway to computing careers: Students study Computer Science, Physics & Math alongside core subjects. Excellent preparation for university. :contentReference[oaicite:10]{index=10}</p>
+      <div class="video‑inline" data-vid="VJQ6P7Ly5A8"></div>
+    </div>
+    <div id="bs" class="tab-panel">
+      <p>The 4‑year BSCS degree builds on PU affiliation, and many students intern or freelance while learning. Modern ICT labs and research‑oriented faculty. :contentReference[oaicite:11]{index=11}</p>
+    </div>
+    <div id="bba" class="tab-panel">
+      <p>BBA and I.Com graduates enjoy excellent placement opportunities in banking, finance, and startups.</p>
+    </div>
+  </section>
+   <!-- Gallery Section -->
+  <section class="gallery">
+    <h2>Campus & Department Gallery</h2>
+    <div class="grid">
+      <img src="WhatsApp Image 2025-08-04 at 16.33.39_1f88de08.jpg" alt="Computer Lab 1" data-large="img/lab‑1‑full.jpg">
+      <img src="Superior Group of Colleges Logo.svg" alt="Computer Lab 2" data-large="img/lab‑2‑full.jpg">
+      <img src="WhatsApp Image 2025-08-04 at 16.33.39_1f88de08.jpg" alt="Department Library" data-large="img/library‑full.jpg">
+      <img src="WhatsApp Image 2025-08-04 at 16.33.39_1f88de08.jpg" alt="Faculty & Students" data-large="img/team‑full.jpg">
+    </div>
+  </section>
+
+  <!-- Contact & Footer -->
+  <footer>
+    <h2>Contact Us</h2>
+    <p>Superior College … 6<sup>th</sup> Road, Saddique Chowk, Rawalpindi.</p>
+    <p>Phone: 051‑1234567 | Email: csdept@superior.edu.pk</p>
+    <p>&copy; 2025 Superior College – 6<sup>th</sup> Road Campus</p>
+  </footer>
+
+  <!-- JavaScript for tabs, video and lightbox -->
+  <script >
+  // Tab switching
+document.querySelectorAll('.tab-list button').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.tab-list button').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const target = btn.dataset.target;
+    document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+    document.getElementById(target).classList.add('active');
+  });
+});
+
+// Lazy insert video iframe on click (avoid autoplay until user wants)
+function insertYouTube(div, videoId) {
+  const iframe = document.createElement('iframe');
+  iframe.src = `https://www.youtube.com/embed/${videoId}?rel=0&showinfo=0`;
+  iframe.width = '100%';
+  iframe.allow = 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture';
+  iframe.allowFullscreen = true;
+  div.innerHTML = '';
+  div.appendChild(iframe);
+}
+// Hero play button
+document.querySelector('.hero-content button').addEventListener('click', e => {
+  insertYouTube(e.target.parentElement, e.target.dataset.vid);
+});
+// Program inline video
+const inlineVidDiv = document.querySelector('.video‑inline');
+if (inlineVidDiv) {
+  inlineVidDiv.addEventListener('click', () => {
+    insertYouTube(inlineVidDiv, inlineVidDiv.dataset.vid);
+  });
+  inlineVidDiv.innerHTML = '<button class="inline‑play">▶ Play program video</button>';
+}
+
+// Lightbox gallery
+const lightbox = document.createElement('div');
+lightbox.id = 'lightbox';
+lightbox.style.cssText = `
+  position: fixed; inset: 0; background: rgba(0,0,0,0.8);
+  display: none; align-items: center; justify-content: center; z-index: 9999;
+`;
+const imgLB = document.createElement('img');
+imgLB.style.maxWidth = '90%'; imgLB.style.maxHeight = '90%';
+lightbox.appendChild(imgLB);
+document.body.appendChild(lightbox);
+
+document.querySelectorAll('.gallery img').forEach(img => {
+  img.addEventListener('click', () => {
+    imgLB.src = img.dataset.large || img.src;
+    lightbox.style.display = 'flex';
+  });
+});
+lightbox.addEventListener('click', () => lightbox.style.display = 'none');
+</script>
+</body>
+</html>
+

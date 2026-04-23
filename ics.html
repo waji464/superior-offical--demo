@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="42x42" href="Superior Group of Colleges Logo.svg">
+  <title>ICS Program - Superior College</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+    body {
+      background:lightgray;
+      color: white;
+    }
+    header {
+      text-align: center;
+      padding: 40px 20px;
+      background: teal;
+      animation: fadeIn 2s ease-in-out;
+    }
+    header h1 {
+      font-size: 3rem;
+      color:lightgray;
+    }
+    header p {
+      margin-top: 10px;
+      font-size: 1.2rem;
+      color:lightgray;
+    }
+    section {
+      padding: 40px 10%;
+    }
+    .program-intro {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 30px;
+    }
+    .program-intro img {
+      width: 45%;
+      border-radius: 15px;
+      box-shadow: 0px 0px 20px teal;
+      transition: transform 0.5s;
+    }
+    .program-intro img:hover {
+      transform: scale(1.05);
+    }
+    .program-intro div {
+      flex: 1;
+    }
+    .program-intro h2 {
+      color: teal;
+      font-size: 2rem;
+      margin-bottom: 15px;
+    }
+    .program-intro p {
+      font-size: 1.1rem;
+      line-height: 1.6;
+      color:teal;
+    }
+    .features {
+      margin-top: 50px;
+    }
+    .features h2 {
+      text-align: center;
+      font-size: 2.5rem;
+      color: teal;
+      margin-bottom: 20px;
+    }
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .feature {
+      background: #16213e;
+      padding: 20px;
+      border-radius: 15px;
+      text-align: center;
+      box-shadow: 0px 0px 15px rgba(0, 173, 181, 0.4);
+      transition: transform 0.5s;
+    }
+    .feature:hover {
+      transform: translateY(-10px);
+    }
+    .feature h3 {
+      color: #00adb5;
+      margin-bottom: 10px;
+    }
+    footer {
+      text-align: center;
+      background: teal;
+      padding: 20px;
+      margin-top: 40px;
+      font-size: 0.9rem;
+      color:lightgray;
+    }
+    @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>ICS Program</h1>
+    <p>Superior College - Six Road Rawalpindi</p>
+  </header>
+
+  <section class="program-intro">
+    <img src="WhatsApp Image 2025-09-07 at 16.18.18_45e38b0e.jpg" alt="ICS Students">
+    <div>
+      <h2>About ICS</h2>
+      <p>
+        The Intermediate in Computer Science (ICS) program at Superior College is 
+        designed for students who are passionate about technology, programming, and 
+        computer applications. With a strong foundation in mathematics, computer 
+        programming, and general education, ICS prepares students for professional 
+        studies in IT, Computer Science, and Software Engineering.
+      </p>
+    </div>
+  </section>
+
+  <section class="features">
+    <h2>Key Features of ICS Program</h2>
+    <div class="feature-grid">
+      <div class="feature">
+        <h3>🖥️ Computer Programming</h3>
+        <p>Hands-on coding in C, C++, and Python to develop problem-solving skills.</p>
+      </div>
+      <div class="feature">
+        <h3>📊 Mathematics</h3>
+        <p>Strong foundation in Mathematics to prepare students for computing careers.</p>
+      </div>
+      <div class="feature">
+        <h3>📚 Modern Curriculum</h3>
+        <p>Updated syllabus according to board requirements and future trends.</p>
+      </div>
+      <div class="feature">
+        <h3>🎓 Career Path</h3>
+        <p>Leads to higher education in BS Computer Science, IT, Software Engineering.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Superior College Six Road Campus | Designed for Students
+  </footer>
+
+</body>
+</html>

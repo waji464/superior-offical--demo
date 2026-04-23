@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Superior College Admission Form</title>
+  <link rel="icon" type="image/png" sizes="42x42" href="Superior Group of Colleges Logo.svg">
+ <link rel="stylesheet" href="admission foam.css">
+
+</head>
+<body>
+
+  <div class="form-wrapper">
+    <form class="admission-form" novalidate>
+      <h2>Superior College Admission</h2>
+
+      <div class="grid2">
+        <div class="input-field">
+          <input id="fullName" name="fullName" type="text" required />
+          <label for="fullName">Full Name *</label>
+          <span class="highlight"></span>
+        </div>
+
+        <div class="input-field">
+          <input id="email" name="email" type="email" required />
+          <label for="email">Email Address *</label>
+          <span class="highlight"></span>
+        </div>
+      </div>
+
+      <div class="grid3">
+        <div class="input-field">
+          <input id="dob" name="dob" type="date" required />
+          <label for="dob">Date of Birth *</label>
+          <span class="highlight"></span>
+        </div>
+
+        <div class="input-field">
+          <select id="gender" name="gender" required>
+            <option value="" disabled selected>– Select Gender –</option>
+            <option>Male</option>
+            <option>Female</option>
+            <option>Other</option>
+          </select>
+          <label for="gender">Gender *</label>
+          <span class="highlight"></span>
+        </div>
+
+        <div class="input-field">
+          <input id="contact" name="contact" type="tel" pattern="[0-9]{10}" required />
+          <label for="contact">Contact No. *</label>
+          <span class="highlight"></span>
+        </div>
+      </div>
+
+      <fieldset class="grouped">
+        <legend>Academic Details</legend>
+        <div class="grid2">
+          <div class="input-field">
+            <input id="sscGPA" name="sscGPA" type="number" step="0.01" min="0" max="5" required />
+            <label for="sscGPA">SSC GPA *</label>
+            <span class="highlight"></span>
+          </div>
+          <div class="input-field">
+            <input id="sscBoard" name="sscBoard" type="text" required />
+            <label for="sscBoard">SSC Board *</label>
+            <span class="highlight"></span>
+          </div>
+        </div>
+
+        <div class="grid2">
+          <div class="input-field">
+            <input id="hscGPA" name="hscGPA" type="number" step="0.01" min="0" max="5" required />
+            <label for="hscGPA">HSC GPA *</label>
+            <span class="highlight"></span>
+          </div>
+          <div class="input-field">
+            <input id="hscBoard" name="hscBoard" type="text" required />
+            <label for="hscBoard">HSC Board *</label>
+            <span class="highlight"></span>
+          </div>
+        </div>
+      </fieldset>
+
+        <div class="grid2">
+        <div class="input-field">
+          <input id="fullName" name="fullName" type="text" required />
+          <label for="fullName">Course *</label>
+          <span class="highlight"></span>
+        </div><br>
+
+      <div class="textarea-field">
+        <textarea id="address" name="address" rows="4" required></textarea>
+        <label for="address">Permanent Address *</label>
+        <span class="highlight"></span>
+      </div>
+      <img src="WhatsApp Image 2025-08-04 at 16.33.39_1f88de08.jpg" alt="dmd">
+
+      <button type="submit" class="btn-submit">Submit Application</button>
+    </form>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="icon" type="image/png" sizes="42x42" href="Superior Group of Colleges Logo.svg">
+  <title>About Us - Superior College</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    body {
+      background: lightgray;
+      color: white;
+      line-height: 1.6;
+    }
+    header {
+      background: teal;
+      padding: 40px 20px;
+      text-align: center;
+      animation: fadeIn 2s ease-in-out;
+    }
+    header h1 {
+      font-size: 3rem;
+      color: lightgray;
+    }
+    header p {
+      margin-top: 10px;
+      font-size: 1.2rem;
+      color:lightgray;
+    }
+    section {
+      padding: 50px 10%;
+    }
+    .about {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+      align-items: center;
+    }
+    .about img {
+      width: 45%;
+      border-radius: 15px;
+      box-shadow: 0 0 20px teal;
+      transition: transform 0.5s;
+    }
+    .about img:hover {
+      transform: scale(1.05);
+    }
+    .about div {
+      flex: 1;
+    }
+    .about h2 {
+      font-size: 2.5rem;
+      color: teal;
+      margin-bottom: 15px;
+    }
+    .about p {
+      color:teal;
+      font-size: 1.1rem;
+    }
+    .mission {
+      margin-top: 50px;
+      text-align: center;
+    }
+    .mission h2 {
+      color:teal;
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+    }
+    .mission p {
+      max-width: 800px;
+      margin: 0 auto;
+      font-size: 1.1rem;
+      color:teal;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 40px;
+    }
+    .card {
+      background: #16213e;
+      padding: 20px;
+      border-radius: 15px;
+      text-align: center;
+      box-shadow: 0px 0px 15px rgba(0, 173, 181, 0.4);
+      transition: transform 0.4s;
+    }
+    .card:hover {
+      transform: translateY(-10px);
+    }
+    .card h3 {
+      margin-bottom: 10px;
+      color: #00adb5;
+    }
+    footer {
+      text-align: center;
+      background: teal;
+      padding: 20px;
+      margin-top: 40px;
+      font-size: 0.9rem;
+      color: #ccc;
+    }
+    @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>About Us</h1>
+    <p>Superior College – Six Road Rawalpindi</p>
+  </header>
+
+  <section class="about">
+    <img src="WhatsApp Image 2025-08-04 at 16.33.39_1f88de08.jpg" alt="Superior College Students">
+    <div>
+      <h2>Who We Are</h2>
+      <p>
+        Superior College Six Road Rawalpindi is a leading institution dedicated to 
+        academic excellence, innovation, and character building. With a mission to 
+        empower youth through quality education, we offer a variety of programs 
+        including FSc, ICS, ICom, FA, and BS-level degrees.  
+        <br><br>
+        Our focus is not only on academics but also on nurturing creativity, 
+        leadership, and modern skills to prepare students for global opportunities.
+      </p>
+    </div>
+  </section>
+
+  <section class="mission">
+    <h2>Our Mission</h2>
+    <p>
+      At Superior College, our mission is to provide quality education with a blend 
+      of modern teaching techniques, state-of-the-art facilities, and a 
+      student-centered approach. We aim to create future leaders who excel in 
+      education, ethics, and professionalism.
+    </p>
+  </section>
+
+  <section class="values">
+    <h2 style="text-align:center; margin-top:40px; color:teal; font-size:2.5rem;">Our Core Values</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>🎓 Excellence</h3>
+        <p>Providing high-quality education with professional faculty and resources.</p>
+      </div>
+      <div class="card">
+        <h3>🌍 Innovation</h3>
+        <p>Encouraging creative ideas, research, and technology integration.</p>
+      </div>
+      <div class="card">
+        <h3>🤝 Integrity</h3>
+        <p>Building strong character, ethics, and respect among students.</p>
+      </div>
+      <div class="card">
+        <h3>⭐ Leadership</h3>
+        <p>Shaping confident leaders ready to take on global challenges.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Superior College Six Road Campus | About Us Page
+  </footer>
+
+</body>
+</html>
